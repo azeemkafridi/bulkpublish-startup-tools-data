@@ -1,0 +1,10 @@
+name: "Orkas"
+description: "Local-first desktop workspace where small teams coordinate AI agents to create research briefs, documents and slides from project files."
+source_url: "https://orkas.ai/"
+category: "Operations & Productivity"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://orkas.ai/res/orkas.png"
+markdown: "## Pricing\n\nFree MIT-licensed desktop app for macOS and Windows. Hosted model usage and optional services may incur charges, depending on the provider and plan.\n\n## Links\n\n- Website: <https://orkas.ai/>\n- Repository: <https://github.com/Orkas-AI/Orkas>\n"
+updated_at: "2026-12-08 23:23"
