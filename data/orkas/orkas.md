@@ -4,5 +4,5 @@ Free MIT-licensed desktop app for macOS and Windows. Hosted model usage and opti
 
 ## Links
 
-- Website: <https://orkas.ai/?source=gh_everstartup>
+- Website: <https://orkas.ai/>
 - Repository: <https://github.com/Orkas-AI/Orkas>
