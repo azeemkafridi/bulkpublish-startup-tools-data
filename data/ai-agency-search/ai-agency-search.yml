@@ -1,0 +1,9 @@
+name: "AI Agency Search"
+description: "Directory for finding and hiring AI agencies, searchable by service, US city and industry."
+source_url: "https://aiagencysearch.com/"
+category: "Hiring & HR"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/aiagencysearch.com.ico"
+markdown: "## Pricing\n\nFree to search. A basic agency listing is free.\n\n## Links\n\n- Website: <https://aiagencysearch.com/>\n"
+updated_at: "2026-12-09 21:50"
