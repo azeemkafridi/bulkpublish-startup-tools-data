@@ -1,0 +1,10 @@
+name: "Transformer.gg"
+description: "Marketplace for sponsored X and LinkedIn posts where creators set their own rate and startups or AI agents book deals via web or MCP."
+source_url: "https://transformer.gg/"
+category: "Growth & Marketing"
+tags:
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://transformer.gg/assets/transformer-512.png"
+markdown: "## Pricing\n\nFree to join. Creators set their own rate and receive 100% of it; brands pay a 20% platform fee included in the price.\n\n## Links\n\n- Website: <https://transformer.gg/>\n- MCP Server: <https://transformer.gg/mcp>\n- Repository: <https://github.com/NBV-AppFactory/transformer-mcp>\n"
+updated_at: "2026-12-10 04:25"
